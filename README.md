@@ -27,6 +27,24 @@ devashish = {
 
 <table>
 <tr>
+<td colspan="2" valign="top">
+
+### 🕐 [Chrono](https://github.com/Devashish-Rawat1/chrono) &nbsp;·&nbsp; [**▶ Live Demo**](https://chrono-60aj.onrender.com/)
+
+**Autonomous Multi-Agent Weekly Planner — Matrix-Themed Terminal UI**
+
+A multi-agent planning assistant that turns a short conversation into a fully-scheduled week, then ships three outputs: **Google Calendar events**, a **styled Excel planner**, and a **plain-English summary**. Core design principle — *the LLM judges, but Python schedules*: Groq classifies task focus & urgency, while a deterministic constraint solver handles every minute of placement (no double-booking, breaks respected, honest capacity reporting).
+
+- **Multi-agent pipeline**: onboarding → task analysis (LLM) → deterministic scheduler → 3 outputs
+- **One codebase, two modes**: Eel desktop app + FastAPI hosted web app (frontend auto-detects)
+- Google Calendar OAuth 2.0 (redirect flow + PKCE), per-user sessions, live on Render
+- Retro terminal UX: Matrix rain, animated ASCII face, voice clips, block cursor
+
+`Python` `FastAPI` `Groq LLM` `Multi-Agent` `Google Calendar API` `OAuth2` `openpyxl` `Eel`
+
+</td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 ### 📦 [DemandSense](https://github.com/Devashish-Rawat1/DemandSense)
