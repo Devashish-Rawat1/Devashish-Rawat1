@@ -4,7 +4,7 @@
 
 ### Data Scientist · ML Engineer · Builder of Things That Actually Work
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1000&color=00F7FF&center=true&vCenter=true&width=600&lines=Turning+raw+data+into+real+decisions.;Machine+Learning+%7C+Deep+Learning+%7C+Computer+Vision;Building+end-to-end+ML+systems+since+day+one.)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1000&color=00F7FF&center=true&vCenter=true&width=600&lines=Turning+raw+data+into+real+decisions.;Machine+Learning+%7C+Deep+Learning+%7C+Computer+Vision;Multi-Agent+Systems+%7C+LLM+Pipelines+%7C+GenAI;Building+end-to-end+ML+systems+since+day+one.)](https://git.io/typing-svg)
 
 </div>
 
@@ -15,9 +15,11 @@
 ```python
 devashish = {
     "role"      : "Data Scientist / ML Engineer",
-    "focus"     : ["Forecasting & Optimization", "Computer Vision", "Deep Learning"],
-    "currently" : "Building production-ready ML pipelines & CV systems",
-    "fun_fact"  : "I also shipped a Chrome Extension on Chrome Store",
+    "focus"     : ["AI Agents & LLM Pipelines", "Forecasting & Optimization",
+                   "Computer Vision", "Anomaly Detection"],
+    "currently" : "Building multi-agent systems & production-ready ML pipelines",
+    "shipped"   : ["Multi-agent planner", "4 deployed ML apps", "Chrome Extension"],
+    "fun_fact"  : "My planner has a Matrix rain terminal UI — because why not",
 }
 ```
 
@@ -40,7 +42,7 @@ A multi-agent planning assistant that turns a short conversation into a fully-sc
 - Google Calendar OAuth 2.0 (redirect flow + PKCE), per-user sessions, live on Render
 - Retro terminal UX: Matrix rain, animated ASCII face, voice clips, block cursor
 
-`Python` `FastAPI` `Groq LLM` `Multi-Agent` `Google Calendar API` `OAuth2` `openpyxl` `Eel`
+`Python` `FastAPI` `Groq LLM` `Agno` `Multi-Agent` `Google Calendar API` `OAuth2` `openpyxl` `Eel` `Render`
 
 </td>
 </tr>
@@ -82,7 +84,7 @@ Implemented the Huang & Belongie (2017) AdaIN architecture from scratch. VGG-19 
 <tr>
 <td width="50%" valign="top">
 
-### ⭐ [Path-To-Anime](https://github.com/Devashish-Rawat1/Path-To-Anime-v1.1)
+### ⭐ [Path-To-Anime](https://github.com/Devashish-Rawat1/Path-To-Anime-v1.2)
 
 **Chrome Extension — Anime Discovery Companion**
 
@@ -120,10 +122,13 @@ End-to-end machine learning pipeline and Streamlit app for used car price predic
 ### `// more in the works...`
 
 <pre>
+$ git log --oneline -1
+✔ shipped: Chrono [Agentic AI]  — multi-agent planner, live on Render
+
 $ git status
 On branch main
 Changes staged for commit:
-  - new_project_1.py  [Agentic AI]
+  - new_project_1.py  [RAG pipeline]
   - new_project_2.py  [LLM powered application]
   - new_project_3.py  [Generative AI]
   - new_project_4.py  [MLOps tooling]
@@ -148,6 +153,16 @@ Stay tuned. 👀
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
 
+**GenAI & AI Agents**
+
+![AI Agents](https://img.shields.io/badge/AI%20Agents-Multi--Agent%20Systems-8A2BE2?style=for-the-badge&logo=probot&logoColor=white)
+![Agno](https://img.shields.io/badge/Agno-Agent%20Framework-FF5A5F?style=for-the-badge&logo=fastapi&logoColor=white)
+![Groq](https://img.shields.io/badge/Groq-LLM%20Inference-F55036?style=for-the-badge&logo=lightning&logoColor=white)
+![OpenRouter](https://img.shields.io/badge/OpenRouter-LLM%20Routing-6566F1?style=for-the-badge&logo=openai&logoColor=white)
+![LLMs](https://img.shields.io/badge/LLMs-Llama%203.3%2070B-0467DF?style=for-the-badge&logo=meta&logoColor=white)
+![RAG](https://img.shields.io/badge/RAG-Retrieval%20Augmented-00A86B?style=for-the-badge&logo=databricks&logoColor=white)
+![Prompt Engineering](https://img.shields.io/badge/Prompt-Engineering-FFB000?style=for-the-badge&logo=openaigym&logoColor=white)
+
 **ML / Deep Learning**
 
 ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
@@ -163,13 +178,18 @@ Stay tuned. 👀
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
 ![Seaborn](https://img.shields.io/badge/Seaborn-3776AB?style=for-the-badge&logo=seaborn&logoColor=white)
 ![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=matplotlib&logoColor=white)
+![Plotly](https://img.shields.io/badge/Plotly-3F4F75?style=for-the-badge&logo=plotly&logoColor=white)
 ![SHAP](https://img.shields.io/badge/SHAP-FF6B6B?style=for-the-badge&logo=data&logoColor=white)
 
 **Deployment & Tools**
 
 ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![Gradio](https://img.shields.io/badge/Gradio-FF7C00?style=for-the-badge&logo=gradio&logoColor=white)
 ![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
 ![Hugging Face](https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
+![Render](https://img.shields.io/badge/Render-46E3B7?style=for-the-badge&logo=render&logoColor=black)
+![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
 ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
@@ -200,6 +220,7 @@ Stay tuned. 👀
 <div align="center">
 
 [![GitHub](https://img.shields.io/badge/GitHub-Devashish--Rawat1-181717?style=for-the-badge&logo=github)](https://github.com/Devashish-Rawat1)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Devashish%20Rawat-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/devashish-rawat-59786a284)
 [![Instagram](https://img.shields.io/badge/Instagram-devashish__rawat-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/devashish__rawat)
 [![Hugging Face](https://img.shields.io/badge/HuggingFace-Drazan-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)](https://huggingface.co/spaces/Drazan)
 [![Chrome Store](https://img.shields.io/badge/Chrome%20Extension-Path--to--Anime-4285F4?style=for-the-badge&logo=googlechrome&logoColor=white)](https://chromewebstore.google.com/detail/path-to-anime/hmkdpjckcgcmhbdpiimkaddjhhfcgbpg)
