@@ -161,7 +161,6 @@ Stay tuned. 👀
 ![OpenRouter](https://img.shields.io/badge/OpenRouter-LLM%20Routing-6566F1?style=for-the-badge&logo=openai&logoColor=white)
 ![LLMs](https://img.shields.io/badge/LLMs-Llama%203.3%2070B-0467DF?style=for-the-badge&logo=meta&logoColor=white)
 ![RAG](https://img.shields.io/badge/RAG-Retrieval%20Augmented-00A86B?style=for-the-badge&logo=databricks&logoColor=white)
-![Prompt Engineering](https://img.shields.io/badge/Prompt-Engineering-FFB000?style=for-the-badge&logo=openaigym&logoColor=white)
 
 **ML / Deep Learning**
 
@@ -219,7 +218,6 @@ Stay tuned. 👀
 
 <div align="center">
 
-[![GitHub](https://img.shields.io/badge/GitHub-Devashish--Rawat1-181717?style=for-the-badge&logo=github)](https://github.com/Devashish-Rawat1)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Devashish%20Rawat-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/devashish-rawat-59786a284)
 [![Instagram](https://img.shields.io/badge/Instagram-devashish__rawat-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/devashish__rawat)
 [![Hugging Face](https://img.shields.io/badge/HuggingFace-Drazan-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)](https://huggingface.co/spaces/Drazan)
