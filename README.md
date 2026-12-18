@@ -138,16 +138,11 @@ Cleaned the raw REFIT smart-meter dataset and trained 5 models to estimate washi
 ### `// more in the works...`
 
 <pre>
-$ git log --oneline -1
-✔ shipped: REFIT Disaggregation [NILM]  — washing-machine load monitoring study
-
 $ git status
 On branch main
 Changes staged for commit:
   - new_project_1.py  [RAG pipeline]
-  - new_project_2.py  [LLM powered application]
-  - new_project_3.py  [Generative AI]
-  - new_project_4.py  [MLOps tooling]
+  - new_project_2.py  [GenAI tooling]
 
 Stay tuned. 👀
 </pre>
