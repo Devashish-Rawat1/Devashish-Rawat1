@@ -18,7 +18,7 @@ devashish = {
     "focus"     : ["AI Agents & LLM Pipelines", "Forecasting & Optimization",
                    "Computer Vision", "Anomaly Detection"],
     "currently" : "Building multi-agent systems & production-ready ML pipelines",
-    "shipped"   : ["Multi-agent planner", "4 deployed ML apps", "Chrome Extension"],
+    "shipped"   : ["Multi-agent planner", "5 deployed ML apps", "Chrome Extension", "NILM energy disaggregation study"],
     "fun_fact"  : "My planner has a Matrix rain terminal UI — because why not",
 }
 ```
@@ -117,13 +117,29 @@ End-to-end machine learning pipeline and Streamlit app for used car price predic
 </td>
 </tr>
 <tr>
-<td colspan="2" valign="top">
+<td width="50%" valign="top">
+
+### 🧺 [REFIT Disaggregation](https://github.com/Devashish-Rawat1/REFIT_Disaggregation_Assignment)
+
+**NILM — Appliance Power from Whole-House Data Alone**
+
+End-to-end smart-home energy pipeline — cleaned the raw REFIT dataset, studied usage across 6 households, and trained 5 models to estimate washing-machine power from the aggregate signal alone.
+
+- Best model: **Random Forest** (RMSE 93.91 W)
+- Chronological split, zero data leakage (verified)
+- Failure analysis + utility-facing recommendations
+- Interactive [Streamlit report](https://github.com/Devashish-Rawat1/REFIT_Disaggregation_Assignment)
+
+`Scikit-Learn` `XGBoost` `LightGBM` `PyTorch` `Streamlit` `NILM`
+
+</td>
+<td width="50%" valign="top">
 
 ### `// more in the works...`
 
 <pre>
 $ git log --oneline -1
-✔ shipped: Chrono [Agentic AI]  — multi-agent planner, live on Render
+✔ shipped: REFIT Disaggregation [NILM]  — washing-machine load monitoring study
 
 $ git status
 On branch main
