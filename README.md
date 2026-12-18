@@ -121,16 +121,16 @@ End-to-end machine learning pipeline and Streamlit app for used car price predic
 
 ### 🧺 [REFIT Disaggregation](https://github.com/Devashish-Rawat1/REFIT_Disaggregation_Assignment)
 
-**NILM — Appliance Power from Whole-House Data Alone**
+**NILM — Appliance Power from Aggregate Data**
 
-End-to-end smart-home energy pipeline — cleaned the raw REFIT dataset, studied usage across 6 households, and trained 5 models to estimate washing-machine power from the aggregate signal alone.
+Cleaned the raw REFIT smart-meter dataset and trained 5 models to estimate washing-machine power from whole-house data alone.
 
 - Best model: **Random Forest** (RMSE 93.91 W)
-- Chronological split, zero data leakage (verified)
-- Failure analysis + utility-facing recommendations
+- Leakage-verified chronological split
+- Full failure analysis & recommendations
 - Interactive [Streamlit report](https://github.com/Devashish-Rawat1/REFIT_Disaggregation_Assignment)
 
-`Scikit-Learn` `XGBoost` `LightGBM` `PyTorch` `Streamlit` `NILM`
+`Scikit-Learn` `XGBoost` `LightGBM` `PyTorch` `Streamlit`
 
 </td>
 <td width="50%" valign="top">
